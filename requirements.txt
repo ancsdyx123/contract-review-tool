@@ -1,0 +1,6 @@
+flask
+anthropic
+python-docx
+PyMuPDF
+python-dotenv
+gunicorn
